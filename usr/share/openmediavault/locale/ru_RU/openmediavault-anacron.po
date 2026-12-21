@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-anacron\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-31 00:54+0000\n"
+"POT-Creation-Date: 2026-11-29 23:41+0000\n"
 "PO-Revision-Date: 2014-02-12 13:12+0000\n"
 "Last-Translator: Дмитрий <bardimnik@rambler.ru>, 2023\n"
 "Language-Team: Russian (http://app.transifex.com/openmediavault-plugin-developers/openmediavault-anacron/language/ru/)\n"
@@ -40,13 +40,13 @@ msgid "Create"
 msgstr "Создать"
 
 msgid "Created task."
-msgstr "Создал задачу."
+msgstr "Задача создана."
 
 msgid "Delay"
 msgstr "Задержка"
 
 msgid "Edit"
-msgstr "Редактировать"
+msgstr "Изменить"
 
 msgid "Enable"
 msgstr "Включить"
@@ -55,10 +55,10 @@ msgid "Enabled"
 msgstr "Включено"
 
 msgid "Execute anacron task ..."
-msgstr "Выполнение задания анакрона ..."
+msgstr "Выполнение задачи Anacron ..."
 
 msgid "Identifier"
-msgstr "Индентификатор"
+msgstr "Идентификатор"
 
 msgid "Period"
 msgstr "Период"
@@ -70,13 +70,13 @@ msgid "Select an user ..."
 msgstr "Выберите пользователя ..."
 
 msgid "Send Email"
-msgstr "Отправить Email"
+msgstr "Отправить email"
 
 msgid "Send email"
 msgstr "Отправить email"
 
 msgid "Updated task."
-msgstr "Обновленная задача."
+msgstr "Задача обновлена."
 
 msgid "User"
 msgstr "Пользователь"

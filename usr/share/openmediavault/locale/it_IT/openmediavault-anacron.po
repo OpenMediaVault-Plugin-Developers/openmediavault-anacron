@@ -3,15 +3,15 @@
 # This file is distributed under the same license as the openmediavault-anacron package.
 # 
 # Translators:
-# Giovanni Scafora <scafora.giovanni@gmail.com>, 2025
+# Giovanni Scafora <scafora.giovanni@gmail.com>, 2025-2026
 # d5316b6b4d283a9cbe4ea704ae8abe02_b972f24 <bd82b27c045fcb3aa6bd04640e5224c5_36908>, 2014-2015
 msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-anacron\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-31 00:54+0000\n"
+"POT-Creation-Date: 2026-11-29 23:41+0000\n"
 "PO-Revision-Date: 2014-02-12 13:12+0000\n"
-"Last-Translator: Giovanni Scafora <scafora.giovanni@gmail.com>, 2025\n"
+"Last-Translator: Giovanni Scafora <scafora.giovanni@gmail.com>, 2025-2026\n"
 "Language-Team: Italian (http://app.transifex.com/openmediavault-plugin-developers/openmediavault-anacron/language/it/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -37,7 +37,7 @@ msgid "Create"
 msgstr "Crea"
 
 msgid "Created task."
-msgstr "Task creato."
+msgstr "Il task è stato creato."
 
 msgid "Delay"
 msgstr "Ritardo"
@@ -52,7 +52,7 @@ msgid "Enabled"
 msgstr "Abilitato"
 
 msgid "Execute anacron task ..."
-msgstr "Eseguo il task di anacron ..."
+msgstr "Esecuzione del task di anacron in corso..."
 
 msgid "Identifier"
 msgstr "Identificatore"
