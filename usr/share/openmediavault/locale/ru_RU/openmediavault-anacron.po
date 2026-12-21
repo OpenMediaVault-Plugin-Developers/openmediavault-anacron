@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-anacron\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 23:41+0000\n"
+"POT-Creation-Date: 2026-12-21 18:48+0000\n"
 "PO-Revision-Date: 2014-02-12 13:12+0000\n"
 "Last-Translator: Дмитрий <bardimnik@rambler.ru>, 2023\n"
 "Language-Team: Russian (http://app.transifex.com/openmediavault-plugin-developers/openmediavault-anacron/language/ru/)\n"
@@ -44,6 +44,9 @@ msgstr "Задача создана."
 
 msgid "Delay"
 msgstr "Задержка"
+
+msgid "Delay time in minutes."
+msgstr ""
 
 msgid "Edit"
 msgstr "Изменить"

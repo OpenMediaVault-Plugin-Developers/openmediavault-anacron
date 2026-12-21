@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-anacron\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 23:41+0000\n"
+"POT-Creation-Date: 2026-12-21 18:48+0000\n"
 "PO-Revision-Date: 2014-02-12 13:12+0000\n"
 "Last-Translator: Stefan Thrane Overby <stoverby@gmail.com>, 2014-2015\n"
 "Language-Team: Danish (http://app.transifex.com/openmediavault-plugin-developers/openmediavault-anacron/language/da/)\n"
@@ -40,6 +40,9 @@ msgstr ""
 
 msgid "Delay"
 msgstr "Forsinkelse"
+
+msgid "Delay time in minutes."
+msgstr ""
 
 msgid "Edit"
 msgstr ""
